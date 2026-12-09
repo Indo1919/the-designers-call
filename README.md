@@ -1,10 +1,14 @@
 # The Designer’s Call
 
-**Taste, choice, and AI in thirty micro-responses, chosen from 357 written by twenty classmates.**
+**The argument:** AI should be treated as a tool that can supercharge UI/UX designers, as long as the designer keeps the wheel: the problem, the reasoning, and the final call stay ours.
+
+Fifteen excerpts and fifteen responses from my classmates’ micro-responses, chosen from 357, organized thematically and ordered as an argument in three parts: I. Making choices (taste is the reasoning behind a choice), II. Handing them off (hand off the work, keep the decisions), III. Keeping the wheel (learning and responsibility stay ours). Excerpts carry their full citation and are credited to the classmate who submitted them; responses are credited by first name.
+
+**Why GitHub:** every selection is its own file, added in its own commit, so the [commit history](https://github.com/Indo1919/the-designers-call/commits/main) is a record of each choice I made. That suits a collection about designers making choices and owning them.
 
 Visit **[https://indo1919.github.io/the-designers-call/](https://indo1919.github.io/the-designers-call/)**: sit at the seminar table, read the collection, or see the whole semester as data.
 
-A collection by Matias Indacochea for Project 3 of the Visual Culture Seminar, Parsons School of Design, fall 2026. Each selection lives in its own file in [`collection/`](collection/) and was added in its own commit, so the [commit history](https://github.com/Indo1919/the-designers-call/commits/main) is a record of every choice. The counts behind the charts are in [`data/`](data/).
+A collection by Matias Indacochea for Project 3 of the Visual Culture Seminar, Parsons School of Design, fall 2026. The counts behind the charts are in [`data/`](data/).
 
 ## The Designer’s Call (framing essay)
 
@@ -14,48 +18,66 @@ Making choices sets the standard at the center; before AI came up, all the readi
 
 ## I. Making choices
 
+**Taste is the reasoning behind a choice.** Taste shows in choices you can explain. The standard is moving from who has a good eye to who can give the reasons.
+
 Before any tool, design is a run of decisions. The readings and the room agree that taste shows in the reasons behind them, not in a good eye alone.
 
-- [01. Excerpt, Crystal, week 2](collection/01-crystal-week-2-excerpt.md)
-- [02. Response, Crystal, week 2](collection/02-crystal-week-2-response.md)
-- [03. Excerpt, Leila, week 2](collection/03-leila-week-2-excerpt.md)
-- [04. Excerpt, Andrea, week 2](collection/04-andrea-week-2-excerpt.md)
-- [05. Excerpt, Hyunjin, week 4](collection/05-hyunjin-week-4-excerpt.md)
-- [06. Response, Felix, week 2](collection/06-felix-week-2-response.md)
-- [07. Response, Yen, week 2](collection/07-yen-week-2-response.md)
-- [08. Excerpt, Leila, week 5](collection/08-leila-week-5-excerpt.md)
-- [09. Response, Yen, week 6](collection/09-yen-week-6-response.md)
-- [10. Response, Charitaa, week 6](collection/10-charitaa-week-6-response.md)
+- **[01. “designing is making choices”](collection/01-crystal-week-2-excerpt.md)** Excerpt, Crystal, week 2. *Why it’s here:* The starting point: designing is making choices, and every choice closes off other possibilities.
+- **[02. “you can only be more intentional about how you use or move away from them”](collection/02-crystal-week-2-response.md)** Response, Crystal, week 2. *Why it’s here:* Choices are never neutral. Even a color carries meanings you can only use, or move away from, on purpose.
+- **[03. “There is no recipe for this.”](collection/03-leila-week-2-excerpt.md)** Excerpt, Leila, week 2. *Why it’s here:* There is no recipe for choosing well. It is a way of thinking: weighing aims, means and method.
+- **[04. “you are only as intentional as you are informed”](collection/04-andrea-week-2-excerpt.md)** Excerpt, Andrea, week 2. *Why it’s here:* Intention depends on knowledge. You can only choose on purpose what you understand.
+- **[05. “they have a choice”](collection/05-hyunjin-week-4-excerpt.md)** Excerpt, Hyunjin, week 4. *Why it’s here:* Knowing how an interface came to be is what shows it was a choice at all.
+- **[06. “not everybody suddenly became an expert”](collection/06-felix-week-2-response.md)** Response, Felix, week 2. *Why it’s here:* The case for AI as a tool: like the phone camera, it gives everyone the tool, and expertise still decides what it is worth.
+- **[07. “define the problem precisely, instead of letting it do everything”](collection/07-yen-week-2-response.md)** Response, Yen, week 2. *Why it’s here:* How the professionals use it: define the problem precisely first, then let AI help. The choosing comes before the tool.
+- **[08. “helps nurture taste”](collection/08-leila-week-5-excerpt.md)** Excerpt, Leila, week 5. *Why it’s here:* Taste is built by explaining why something feels right, not only by feeling it.
+- **[09. “explain the “why” behind our decisions”](collection/09-yen-week-6-response.md)** Response, Yen, week 6. *Why it’s here:* Designers are hired for the reasoning behind a decision, not for intuition alone.
+- **[10. “knowing which versions actually help the target user”](collection/10-charitaa-week-6-response.md)** Response, Charitaa, week 6. *Why it’s here:* Taste is changing, not disappearing. With a hundred AI prototypes, it means knowing which one actually helps the user.
 
 ## II. Handing them off
 
+**Hand off the work, keep the decisions.** Used as a tool, AI supercharges the work, as long as the designer decides what to hand off and stays in control of what it chooses.
+
 A prompt is a handful of choices and the model fills in the rest. Here the class works out how to use AI as a tool without giving away the decisions.
 
-- [11. Excerpt, Hannah, week 9](collection/11-hannah-week-9-excerpt.md)
-- [12. Excerpt, Fan, week 10](collection/12-fan-week-10-excerpt.md)
-- [13. Excerpt, Crystal, week 9](collection/13-crystal-week-9-excerpt.md)
-- [14. Excerpt, Claire, week 9](collection/14-claire-week-9-excerpt.md)
-- [15. Excerpt, Simrin, week 9](collection/15-simrin-week-9-excerpt.md)
-- [16. Response, Andrea, week 6](collection/16-andrea-week-6-response.md)
-- [17. Response, Leila, week 6](collection/17-leila-week-6-response.md)
-- [18. Response, Simrin, week 9](collection/18-simrin-week-9-response.md)
-- [19. Excerpt, Jasmine, week 9](collection/19-jasmine-week-9-excerpt.md)
-- [20. Response, Felix, week 6](collection/20-felix-week-6-response.md)
-- [21. Response, Jasmine, week 6](collection/21-jasmine-week-6-response.md)
+- **[11. “the artistry lies in the many choices that a photographer makes”](collection/11-hannah-week-9-excerpt.md)** Excerpt, Hannah, week 9. *Why it’s here:* Photography became art once people saw the choices behind it. A new tool does not end choosing; it moves it.
+- **[12. “art is something that results from making a lot of choices”](collection/12-fan-week-10-excerpt.md)** Excerpt, Fan, week 10. *Why it’s here:* Chiang’s working definition, and the hinge of this part: art is the result of many choices.
+- **[13. “choices at every scale”](collection/13-crystal-week-9-excerpt.md)** Excerpt, Crystal, week 9. *Why it’s here:* The small choices made while building matter as much as the big idea, so they are worth keeping.
+- **[14. “far more decisions”](collection/14-claire-week-9-excerpt.md)** Excerpt, Claire, week 9. *Why it’s here:* A painter makes more decisions than any prompt can hold. That gap is where control matters.
+- **[15. “it has to fill in for all of the choices that you are not making”](collection/15-simrin-week-9-excerpt.md)** Excerpt, Simrin, week 9. *Why it’s here:* Whatever you don’t decide, the model decides for you. This is why the designer has to stay in control.
+- **[16. “rather than letting it make the decisions for us”](collection/16-andrea-week-6-response.md)** Response, Andrea, week 6. *Why it’s here:* The rule for using it well: direct the tool and keep the creative decisions.
+- **[17. “choose selectively what we are handing off versus what we are doing ourselves”](collection/17-leila-week-6-response.md)** Response, Leila, week 6. *Why it’s here:* Hand off selectively, one decision at a time, and keep control of the machine.
+- **[18. “you have to have the design knowledge and foundations”](collection/18-simrin-week-9-response.md)** Response, Simrin, week 9. *Why it’s here:* Design foundations are what let you direct a model like a coworker.
+- **[19. “generate vastly more than you put into them”](collection/19-jasmine-week-9-excerpt.md)** Excerpt, Jasmine, week 9. *Why it’s here:* The risk to manage: generative AI gives back far more than you put in, unless you put the choices in.
+- **[20. “building products has become the easy part”](collection/20-felix-week-6-response.md)** Response, Felix, week 6. *Why it’s here:* AI makes building the easy part, which makes defining the problem the designer’s most visible skill.
+- **[21. “provide enough information to build trust”](collection/21-jasmine-week-6-response.md)** Response, Jasmine, week 6. *Why it’s here:* Taste and trust are built in the open: give people enough to judge for themselves.
 
 ## III. Keeping the wheel
 
+**Learning and responsibility stay ours.** Credibility rests on what can’t be handed off: the learning, the intention and the responsibility.
+
 What still belongs to the person making the work, and where classmates draw the line before a designer loses credibility.
 
-- [22. Excerpt, Valerie, week 9](collection/22-valerie-week-9-excerpt.md)
-- [23. Response, Valerie, week 9](collection/23-valerie-week-9-response.md)
-- [24. Excerpt, Natay, week 9](collection/24-natay-week-9-excerpt.md)
-- [25. Response, Natay, week 5](collection/25-natay-week-5-response.md)
-- [26. Response, Linzhuo, week 6](collection/26-linzhuo-week-6-response.md)
-- [27. Response, Andrea, week 9](collection/27-andrea-week-9-response.md)
-- [28. Excerpt, Andrea, week 9](collection/28-andrea-week-9-excerpt.md)
-- [29. Response, Crystal, week 9](collection/29-crystal-week-9-response.md)
-- [30. Excerpt, Felix, week 10](collection/30-felix-week-10-excerpt.md)
+- **[22. “express themselves in a medium without actually working in that medium”](collection/22-valerie-week-9-excerpt.md)** Excerpt, Valerie, week 9. *Why it’s here:* Part III opens with the line not to cross: expressing yourself without working in the medium.
+- **[23. “The opportunity for growth was robbed from you.”](collection/23-valerie-week-9-response.md)** Response, Valerie, week 9. *Why it’s here:* The class’s biggest worry: skip the struggle and you skip the growth that builds taste.
+- **[24. “bringing a forklift into the weight room”](collection/24-natay-week-9-excerpt.md)** Excerpt, Natay, week 9. *Why it’s here:* A forklift in the weight room: the task gets done, the strength never builds.
+- **[25. “the exact same surface-level understanding”](collection/25-natay-week-5-response.md)** Response, Natay, week 5. *Why it’s here:* If everyone asks the same models, everyone risks the same surface-level understanding.
+- **[26. “AI is devouring these distinct styles”](collection/26-linzhuo-week-6-response.md)** Response, Linzhuo, week 6. *Why it’s here:* Even the worry about lost styles ends on advice to use these tools for what was not possible before.
+- **[27. “how we differentiate human creativity from AI”](collection/27-andrea-week-9-response.md)** Response, Andrea, week 9. *Why it’s here:* The open question: people remix too, so originality depends on what you choose to do with your sources.
+- **[28. “It reduces the amount of intention in the world.”](collection/28-andrea-week-9-excerpt.md)** Excerpt, Andrea, week 9. *Why it’s here:* Chiang’s warning: generated work means less intention in the world. Using AI well means putting the intention back.
+- **[29. “the responsibility feels far removed, even though it’s still there”](collection/29-crystal-week-9-response.md)** Response, Crystal, week 9. *Why it’s here:* Responsibility does not move to the tool. As AI becomes normal, the designer still answers for the result.
+- **[30. “we shape our tools, and thereafter our tools shape us”](collection/30-felix-week-10-excerpt.md)** Excerpt, Felix, week 10. *Why it’s here:* The close: we shape our tools, and then they shape us, so how we choose to use them is the designer’s call.
+
+## How classmates see it
+
+Most agree: use it as a tool, keep the decisions. Some push back on what it can take from you.
+
+- **Use it as a tool, keep the decisions** (7 of 15): 06 Felix, 07 Yen, 10 Charitaa, 16 Andrea, 17 Leila, 18 Simrin, 20 Felix
+- **Taste is the reasoning behind a choice** (3 of 15): 02 Crystal, 09 Yen, 21 Jasmine
+- **Be careful what it takes from you** (5 of 15): 23 Valerie, 25 Natay, 26 Linzhuo, 27 Andrea, 29 Crystal
+
+## Where it lands
+
+**AI supercharges the work. The designer keeps the wheel.**
 
 ## Sources
 
