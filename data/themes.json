@@ -114,7 +114,7 @@
   "part": "II",
   "title": "What a prompt leaves out",
   "question": "Who makes the choices a prompt doesn’t?",
-  "reading": "Twelve of the twenty classmates quoted Ted Chiang’s essay, more than any other writing about AI. His point is about quantity: a prompt holds a few choices, a finished piece holds thousands, and the model makes the rest.",
+  "reading": "Twelve of the twenty classmates quoted Ted Chiang’s essay, more than any other writing about AI. His point is about quantity: a prompt holds a few choices, a finished piece holds thousands, and the model makes the rest. That is the case for control: the designer decides which of those choices to make and which to hand over.",
   "views": [
    {
     "label": "Art is made of many choices",
@@ -150,7 +150,7 @@
   "part": "III",
   "title": "Growth needs the struggle",
   "question": "What do we lose when the work gets easy?",
-  "reading": "This is where the argument turns from the work to the person making it. If the hard part is skipped, so is the learning that the hard part produces.",
+  "reading": "This is where the argument turns from the work to the person making it. If the hard part is skipped, so is the learning that the hard part produces. Using AI well means protecting that learning, not skipping it.",
   "views": [
    {
     "label": "Skipping the work skips the growth",
@@ -184,7 +184,7 @@
   "part": "III",
   "title": "What stays ours",
   "question": "Is the work, and the responsibility for it, still ours?",
-  "reading": "The last weeks asked who owns a result that draws on everyone’s work, and who answers for it. The answers ranged from worry about lost styles to the reminder that people have always remixed.",
+  "reading": "The last weeks asked who owns a result that draws on everyone’s work, and who answers for it. The answers ranged from worry about lost styles to the reminder that people have always remixed. Either way, the designer still answers for the result.",
   "views": [
    {
     "label": "Distinct styles get absorbed",

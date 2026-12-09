@@ -1,4 +1,4 @@
-/* What's left for the designer? — interactions.
+/* The Designer's Call? — interactions.
    The page works without this script; it adds the title sequence, the
    scroll-driven field of every micro-response, search, and wayfinding. */
 (() => {
