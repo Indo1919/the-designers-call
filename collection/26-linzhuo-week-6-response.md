@@ -1,6 +1,6 @@
 ---
 number: 26
-part: "III. What’s left"
+part: "III. Keeping the wheel"
 type: response
 submitted_by: Linzhuo
 week: 6

@@ -1,6 +1,6 @@
 ---
 number: 22
-part: "III. What’s left"
+part: "III. Keeping the wheel"
 type: excerpt
 submitted_by: Valerie
 week: 9

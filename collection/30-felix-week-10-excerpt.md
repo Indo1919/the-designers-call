@@ -1,6 +1,6 @@
 ---
 number: 30
-part: "III. What’s left"
+part: "III. Keeping the wheel"
 type: excerpt
 submitted_by: Felix
 week: 10

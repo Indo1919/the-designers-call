@@ -1,6 +1,6 @@
 ---
 number: 25
-part: "III. What’s left"
+part: "III. Keeping the wheel"
 type: response
 submitted_by: Natay
 week: 5

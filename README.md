@@ -43,7 +43,7 @@ A prompt is a handful of choices and the model fills in the rest. Here the class
 - [20. Response, Felix, week 6](collection/20-felix-week-6-response.md)
 - [21. Response, Jasmine, week 6](collection/21-jasmine-week-6-response.md)
 
-## III. What’s left
+## III. Keeping the wheel
 
 What still belongs to the person making the work, and where classmates draw the line before a designer loses credibility.
 

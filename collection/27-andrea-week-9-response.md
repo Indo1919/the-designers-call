@@ -1,6 +1,6 @@
 ---
 number: 27
-part: "III. What’s left"
+part: "III. Keeping the wheel"
 type: response
 submitted_by: Andrea
 week: 9

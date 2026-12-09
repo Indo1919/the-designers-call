@@ -379,3 +379,30 @@ button { font: inherit; color: inherit; }
 .essay-link { color: #e6edf3; font-size: 14px; padding: 9px 14px; border-radius: 999px; border: 1px solid var(--line); text-decoration: none; background: var(--glass); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
 .essay-link:hover { border-color: rgba(240, 246, 252, .35); }
 .title-acts .tchips { flex-basis: 100%; }
+
+/* ===================== the argument path (hero) ===================== */
+.room-title { padding: 20px 22px 18px; margin-left: -22px; border-radius: 20px; background: linear-gradient(180deg, rgba(10,12,15,.78), rgba(10,12,15,.62)); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+.room-title .thesis { margin-bottom: 16px; }
+.tpath { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 4px; position: relative; }
+.tpath::before { content: ""; position: absolute; left: 17px; top: 14px; bottom: 14px; width: 2px; background: linear-gradient(#3b8bff, #aab3bd 50%, #3fb950); opacity: .55; }
+.tpath .tchip { position: relative; width: 100%; border-radius: 12px; padding: 7px 10px 7px 5px; align-items: flex-start; text-align: left; background: rgba(255,255,255,.03); }
+.tpath .tchip-n { margin-top: 1px; }
+.tchip-b { display: grid; gap: 1px; }
+.tchip-t { font-weight: 500; color: #f0f6fc; font-size: 13.5px; }
+.tchip-k { color: #aeb7c1; font-size: 13px; line-height: 1.35; }
+.tpath-end { position: relative; display: flex; align-items: center; gap: 7px; padding: 6px 10px 2px 5px; font-family: var(--serif); font-size: 16.5px; color: #fff; }
+.tpath-end .tchip-n { background: #f0f6fc; }
+.room-title .room-sub { font-size: 12.5px; }
+@media (max-width: 760px) { .tpath { display: none; } .room-title { margin-left: 0; padding: 14px; } }
+@media (max-height: 820px) { .room-title .thesis { font-size: 17px; margin-bottom: 12px; } .tchip-k { display: none; } }
+
+/* rail: each part says its point */
+.rseg-t { display: grid; }
+.rseg-t i { font-style: normal; color: #8b949e; font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rail-o { color: #c4ccd5; }
+
+/* walk-through: the part's point stays visible */
+.t-take { margin: -4px 0 12px; font-size: 13.5px; font-weight: 500; color: var(--c); }
+.t-take--big { margin: -2px 0 12px; font-size: 16px; }
+.t-why b { display: block; font-size: 11.5px; font-weight: 500; color: #8b949e; margin-bottom: 2px; }
+.t-conc { margin: 4px 0 14px; padding: 12px 14px; border-radius: 12px; background: rgba(255,255,255,.06); font-family: var(--serif); font-size: 17px; color: #fff; }

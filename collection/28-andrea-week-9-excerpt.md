@@ -1,6 +1,6 @@
 ---
 number: 28
-part: "III. What’s left"
+part: "III. Keeping the wheel"
 type: excerpt
 submitted_by: Andrea
 week: 9

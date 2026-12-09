@@ -1,6 +1,6 @@
 ---
 number: 29
-part: "III. What’s left"
+part: "III. Keeping the wheel"
 type: response
 submitted_by: Crystal
 week: 9

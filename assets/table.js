@@ -831,10 +831,10 @@ let tourIdx = -1;
 const rail = $("rail");
 rail.innerHTML = `<div class="rail-parts">${PARTS.map((p) => `
   <div class="rseg" style="--c:${p.color};flex:${p.items.length}" data-part="${p.num}">
-    <button class="rseg-h" data-part="${p.num}"><span class="rseg-n">${p.num}</span><span class="rseg-t">${esc(p.title)}</span></button>
+    <button class="rseg-h" data-part="${p.num}"><span class="rseg-n">${p.num}</span><span class="rseg-t">${esc(p.title)}<i>${esc(D.take[p.num])}</i></span></button>
     <div class="rseg-ticks">${p.items.map((it) => `<button class="tk tk--${it.type}" data-id="${it.id}" aria-label="No. ${it.id}, ${esc(it.name)}, ${it.type === "excerpt" ? "excerpt" : "commentary"}"><span>${it.id}</span></button>`).join("")}</div>
   </div>`).join("")}</div>
-  <div class="rail-foot"><span class="lgi"><span class="lg lg--e"></span>Excerpt, with full citation</span><span class="lgi"><span class="lg lg--r"></span>Response, credited by first name</span><span class="rail-o">Ordered as an argument in three parts</span></div>`;
+  <div class="rail-foot"><span class="lgi"><span class="lg lg--e"></span>Excerpt, with full citation</span><span class="lgi"><span class="lg lg--r"></span>Response, credited by first name</span><span class="rail-o">I + II + III = ${esc(D.conclusion)}</span></div>`;
 function railTip(el, html) {
   const r = room.getBoundingClientRect(), b = el.getBoundingClientRect();
   tip.innerHTML = html; tip.hidden = false;
@@ -873,19 +873,19 @@ function markText(it) {
   return ms >= 0 ? esc(it.text.slice(0, ms)) + `<mark>${esc(it.mark)}</mark>` + esc(it.text.slice(ms + it.mark.length)) : esc(it.text);
 }
 function legendRows() {
-  return `<ol class="legend">${PARTS.map((p) => `<li style="--c:${p.color}"><button data-go="${stepOfPart(p.num)}"><span class="lg-n">${p.num}</span><span class="lg-t">${esc(p.title)}</span><span class="lg-c">${esc(D.claims[p.num])}</span><span class="lg-m">${esc(D.legend[p.num])}</span></button></li>`).join("")}</ol>`;
+  return `<ol class="legend">${PARTS.map((p) => `<li style="--c:${p.color}"><button data-go="${stepOfPart(p.num)}"><span class="lg-n">${p.num}</span><span class="lg-t">${esc(p.title)}: ${esc(D.take[p.num])}</span><span class="lg-c">${esc(D.claims[p.num])}</span><span class="lg-m">${esc(D.legend[p.num])}</span></button></li>`).join("")}</ol>`;
 }
 function renderStep(st) {
   let h = "";
   if (st.kind === "intro") {
     h = `<p class="t-kicker">The argument</p><h2 class="t-h">The Designer’s Call</h2><p class="t-thesis">${esc(D.thesis)}</p>
-      <p class="t-p">${esc(D.context)}</p>${legendRows()}
+      <p class="t-p">${esc(D.context)}</p>${legendRows()}<p class="t-conc">I + II + III = ${esc(D.conclusion)}</p>
       <p class="t-count">30 selections: 15 excerpts with their full citations and 15 responses credited by first name, ordered in three parts.</p>
       <div class="t-act"><button class="primary" data-go="1">Begin with part I</button></div>`;
   } else if (st.kind === "part") {
     const p = PARTS.find((x) => x.num === st.part);
     const ne = p.items.filter((i) => i.type === "excerpt").length;
-    h = `<p class="t-part" style="--c:${p.color}"><span>${p.num}</span>Part ${p.num} of III</p><h2 class="t-h">${esc(p.title)}</h2>
+    h = `<p class="t-part" style="--c:${p.color}"><span>${p.num}</span>Part ${p.num} of III</p><h2 class="t-h">${esc(p.title)}</h2><p class="t-take t-take--big" style="--c:${p.color}">${esc(D.take[p.num])}</p>
       <p class="t-thesis t-thesis--part" style="--c:${p.color}">${esc(D.claims[p.num])}</p><p class="t-p">${esc(p.intro)}</p>
       <p class="t-count">${ne} excerpts and ${p.items.length - ne} responses, nos. ${p.items[0].id} to ${p.items[p.items.length - 1].id}</p>
       <ol class="t-list">${p.items.map((it) => `<li><button data-go="${stepOfItem(it.id)}" style="--c:${p.color}"><span class="tl-n tl-n--${it.type}">${it.id}</span><span class="tl-who">${esc(it.name)}<em>${it.type === "excerpt" ? "excerpt" : "commentary"}</em></span><span class="tl-q">${esc(it.mark)}</span></button></li>`).join("")}</ol>`;
@@ -895,11 +895,12 @@ function renderStep(st) {
       ? `<div class="t-credit"><p class="tc-h">Excerpt chosen by ${esc(it.name)}, week ${it.week}</p><p class="tc-l">Full citation</p><p class="tc-cite">${esc(it.cite)}</p></div>`
       : `<div class="t-credit"><p class="tc-h">Commentary by ${esc(it.name)}, week ${it.week}</p><p class="tc-l">Responding to ${esc(it.to)}</p>${it.ctx ? `<p class="tc-ctx">${esc(it.name)}’s note on what was said: ${esc(it.ctx)}</p>` : ""}</div>`;
     h = `<p class="t-part" style="--c:${p.color}"><span>${p.num}</span>${esc(p.title)}<b>No. ${it.id} of 30</b></p>
-      <p class="t-why" style="--c:${p.color}">${esc(D.notes[it.id])}</p>
+      <p class="t-take" style="--c:${p.color}">${esc(D.take[p.num])}</p>
+      <p class="t-why" style="--c:${p.color}"><b>Why it’s here</b>${esc(D.notes[it.id])}</p>
       <blockquote class="t-text t-text--${it.type}" style="--c:${p.color}">${markText(it)}</blockquote>${credit}
       <div class="t-act"><button data-sit="${esc(it.name)}">Sit in ${esc(it.name)}’s seat</button><a href="collection.html#item-${it.id}">Open in the collection</a></div>`;
   } else {
-    h = `<p class="t-kicker">The call</p><h2 class="t-h">The call stays ours</h2><p class="t-thesis">${esc(D.thesis)}</p>
+    h = `<p class="t-kicker">The call</p><h2 class="t-h">${esc(D.conclusion)}</h2><p class="t-thesis">${esc(D.thesis)}</p>
       <div class="t-stances"><p class="t-sh">How classmates see it</p><p class="t-p">The fifteen responses, grouped by the position they take.</p>
       ${D.stances.map(([lbl, ids]) => `<div class="ts"><p class="ts-l">${esc(lbl)}<span>${ids.length} of 15</span></p><p class="ts-ids">${ids.map((id) => `<button data-go="${stepOfItem(id)}" style="--c:${PART[byId[id].part].color}">${id} ${esc(byId[id].name)}</button>`).join("")}</p></div>`).join("")}</div>
       <div class="t-act"><a class="primary" href="essay.html">Read the essay</a><a href="collection.html">Read the collection</a><button data-exit>Explore the table</button></div>`;
