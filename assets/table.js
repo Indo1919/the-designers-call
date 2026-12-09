@@ -831,10 +831,10 @@ let tourIdx = -1;
 const rail = $("rail");
 rail.innerHTML = `<div class="rail-parts">${PARTS.map((p) => `
   <div class="rseg" style="--c:${p.color};flex:${p.items.length}" data-part="${p.num}">
-    <button class="rseg-h" data-part="${p.num}"><span class="rseg-n">${p.num}</span><span class="rseg-t">${esc(p.title)}<i>${esc(D.take[p.num])}</i></span></button>
+    <button class="rseg-h" data-part="${p.num}"><span class="rseg-n">${p.num}</span><span class="rseg-t">${esc(p.title)}</span></button>
     <div class="rseg-ticks">${p.items.map((it) => `<button class="tk tk--${it.type}" data-id="${it.id}" aria-label="No. ${it.id}, ${esc(it.name)}, ${it.type === "excerpt" ? "excerpt" : "commentary"}"><span>${it.id}</span></button>`).join("")}</div>
   </div>`).join("")}</div>
-  <div class="rail-foot"><span class="lgi"><span class="lg lg--e"></span>Excerpt, with full citation</span><span class="lgi"><span class="lg lg--r"></span>Response, credited by first name</span><span class="rail-o">I + II + III = ${esc(D.conclusion)}</span></div>`;
+  <div class="rail-foot"><span class="lgi"><span class="lg lg--e"></span>Excerpt, with full citation</span><span class="lgi"><span class="lg lg--r"></span>Response, credited by first name</span><span class="rail-o">Ordered as an argument in three parts</span></div>`;
 function railTip(el, html) {
   const r = room.getBoundingClientRect(), b = el.getBoundingClientRect();
   tip.innerHTML = html; tip.hidden = false;
@@ -873,13 +873,13 @@ function markText(it) {
   return ms >= 0 ? esc(it.text.slice(0, ms)) + `<mark>${esc(it.mark)}</mark>` + esc(it.text.slice(ms + it.mark.length)) : esc(it.text);
 }
 function legendRows() {
-  return `<ol class="legend">${PARTS.map((p) => `<li style="--c:${p.color}"><button data-go="${stepOfPart(p.num)}"><span class="lg-n">${p.num}</span><span class="lg-t">${esc(p.title)}: ${esc(D.take[p.num])}</span><span class="lg-c">${esc(D.claims[p.num])}</span><span class="lg-m">${esc(D.legend[p.num])}</span></button></li>`).join("")}</ol>`;
+  return `<ol class="legend">${PARTS.map((p) => `<li style="--c:${p.color}"><button data-go="${stepOfPart(p.num)}"><span class="lg-n">${p.num}</span><span class="lg-t">${esc(p.title)}: ${esc(D.take[p.num])}</span><span class="lg-m">${esc(D.legend[p.num])}</span></button></li>`).join("")}</ol>`;
 }
 function renderStep(st) {
   let h = "";
   if (st.kind === "intro") {
     h = `<p class="t-kicker">The argument</p><h2 class="t-h">The Designer’s Call</h2><p class="t-thesis">${esc(D.thesis)}</p>
-      <p class="t-p">${esc(D.context)}</p>${legendRows()}<p class="t-conc">I + II + III = ${esc(D.conclusion)}</p>
+      <p class="t-p">${esc(D.context.split(". ")[0])}.</p>${legendRows()}<p class="t-conc">I + II + III = ${esc(D.conclusion)}</p>
       <p class="t-count">30 selections: 15 excerpts with their full citations and 15 responses credited by first name, ordered in three parts.</p>
       <div class="t-act"><button class="primary" data-go="1">Begin with part I</button></div>`;
   } else if (st.kind === "part") {
